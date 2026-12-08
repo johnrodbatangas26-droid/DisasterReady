@@ -1,0 +1,12 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  # Optional clean URLs
+  # RewriteRule ^alerts/?$ alerts.php [L]
+  # RewriteRule ^evacuation-centers/?$ evacuation-centers.php [L]
+</IfModule>
+<Files "*.sql">
+  Require all denied
+</Files>
